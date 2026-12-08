@@ -18,8 +18,8 @@ so they always reflect live chain state.
 
 | Method | Path | Description |
 |---|---|---|
-| `GET` | `/api/blockchain/account/{address}` | Proxy for `GET /core/v1/account/{address}`. Returns account info (address, name, balance, permissions, nonce). |
-| `POST` | `/api/blockchain/tx/broadcast` | Proxy for `POST /core/v1/tx/broadcast`. Accepts the signed transaction JSON and returns `{ id, hash, replication, idempotent? }`. |
+| `GET` | `/core/v1/account/:address` | Account info (address, name, balance, permissions, nonce). |
+| `POST` | `/core/v1/tx/broadcast` | Submit a signed transaction (accepts the signed transaction JSON and returns `{ id, hash, replication, idempotent? }`). |
 
 ## Dashboard (session‑authenticated) routes
 
